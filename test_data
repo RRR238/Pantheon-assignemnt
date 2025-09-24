@@ -1,0 +1,8 @@
+input_file.txt|output_file.txt|1234:Pavol:Orszagh:Hviezdoslav:Poetry|1234:Pavol:Orszagh:Hviezdoslav:Poetry|
+input_file.txt|output_file.txt|1234:Pavol::Hviezdoslav:Poetry|1234:Pavol::Hviezdoslav:Poetry|
+input_file.txt|output_file.txt|||
+input_file.txt|output_file.txt|1234:Pavol:Hviezdoslav:Poetry||invalid format
+input_file.txt|output_file.txt|:Pavol::Hviezdoslav:Poetry||missing required fields
+input_file.txt|output_file.txt|1234:Pavol::Poetry||invalid format
+INVALID_INPUT_FILE_FORMAT.pdf|output6.txt|||skipping non-text file
+input_file.txt|INVALID_OUTPUT_FILE_FORMAT.PDF|||output file must be a .txt file
